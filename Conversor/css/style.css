@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background:linear-gradient(#094f00, #fff200);
+    background-attachment: fixed;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+main{
+    background-color: #8d8d8d;
+    border: 1px solid #0b0a0a;
+    border-radius: 8px;
+    margin: 0 auto;
+    margin-top: 50px;
+    width: 600px;
+    height: auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    padding: 5px;
+    border-bottom: 1px solid #222;
+    margin-bottom: 30px;
+}
+
+main p{
+    margin-bottom: 10px;
+}
+
+#valorReal{
+    padding: 10px;
+    width: 315px;
+    margin-bottom: 10px;
+}
+
+#valorMoeda{
+    padding: 10px;
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+#btn{
+    padding: 15px 30px;
+    margin-left: 40%;
+    margin-bottom: 20px;
+    background-color: #094f00;
+    color: #fff;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+#btn:hover{
+    opacity: 1;
+}
+
+.resultado{
+    text-align: center;
+    width: 450px;
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 5px;
+    margin: 0 auto;
+    padding: 10px;
+    font-weight: bold;
+}

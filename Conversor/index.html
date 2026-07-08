@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de moeda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script/script.js" defer></script>
+</head>
+<body>
+
+    <main>
+        <h1>Conversor-Coin</h1>
+        <p>Conversor de real para moedas estrangeiras, escolha abaixo a quantia de R$ e a moeda em que você deseja converter!!!</p>
+
+        <div class="container">
+            <div class="real">
+                <label for="valorReal">R$</label>
+                <input type="number" id="valorReal" name="valorReal" placeholder="Digite a quantidade que você deseja converter" required>
+            </div>
+
+            <div class="moeda">
+                <label for="valorMoeda">Escolha a moeda para converter</label>
+                <select name="valorMoeda" id="valorMoeda">
+                        <option value="6.80">Euro</option>
+                        <option value="5.47">Dólar</option>
+                        <option value="5.97">Libra</option>
+                        <option value="0.32">Iene</option>
+                        <option value="6.75">Franco Suíço</option>
+                        <option value="0.70">Yuan</option>
+                </select>
+            </div>
+
+            <button id="btn">Calcular</button>
+
+            <div class="resultado" id="resultado">
+                <p>Resultado  da operação!!!</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
